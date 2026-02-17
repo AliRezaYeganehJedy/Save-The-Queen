@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: 1d4d965ca15b61a4daa32cadac8c0787
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arrows_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 363
+        width: 179
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 395f9e68ef44f154e8ab0489edf2da5c
+      internalID: -346368415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 360
+        width: 186
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8052c909972ab44b8e421131232e61b
+      internalID: -1479820059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_13
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 430
+        width: 293
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf7680cf9041524981070826653ea32
+      internalID: 1822142901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_14
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 430
+        width: 291
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb5ff278b4826da47a88313e91e9e0c3
+      internalID: -417368241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_31
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 450
+        width: 356
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a04d21b47f08f46baebd9e9d8935c7
+      internalID: -1286389908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_33
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 450
+        width: 355
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9482e125fdc4274393217ae585b6124
+      internalID: -449873423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_67
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 96
+        width: 297
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdf2443aaca25c479d7e5b7e4af5a31
+      internalID: 1577135295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arrows_69
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 96
+        width: 291
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc041c8f62204d94ea78ffa61aa0e244
+      internalID: -1713329688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Arrows_35: -866250207
+      Arrows_9: 710988817
+      Arrows_80: -1280349396
+      Arrows_79: 211559407
+      Arrows_17: -1697918860
+      Arrows_32: 1457732687
+      Arrows_26: 2004131930
+      Arrows_24: -1791994917
+      Arrows_44: -437889463
+      Arrows_55: -600550437
+      Arrows_21: -505823183
+      Arrows_48: 1295133915
+      Arrows_3: -2063187902
+      Arrows_51: 1509906105
+      Arrows_76: 1133256495
+      Arrows_8: 1241793122
+      Arrows_43: 260907005
+      Arrows_23: -1287942245
+      Arrows_7: 302580880
+      Arrows_59: -1223514196
+      Arrows_78: -2119019471
+      Arrows_15: -1821837062
+      Arrows_31: -1286389908
+      Arrows_70: 465688258
+      Arrows_42: 1251060966
+      Arrows_54: 746062282
+      Arrows_86: 1544206415
+      Arrows_11: -482835591
+      Arrows_49: -1029942807
+      Arrows_72: -1669416829
+      Arrows_41: 1311337987
+      Arrows_12: 1683761499
+      Arrows_1: -346368415
+      Arrows_10: 775801350
+      Arrows_18: -1451768675
+      Arrows_71: 280244141
+      Arrows_33: -449873423
+      Arrows_38: -2114409143
+      Arrows_45: -476612448
+      Arrows_30: -294016012
+      Arrows_47: 1794927280
+      Arrows_20: -1472493854
+      Arrows_22: 1040494807
+      Arrows_13: 1822142901
+      Arrows_83: -145820094
+      Arrows_75: -1476333934
+      Arrows_58: 458159577
+      Arrows_16: -1650711574
+      Arrows_63: -346582913
+      Arrows_28: -1494570268
+      Arrows_19: -862861636
+      Arrows_27: 1243759463
+      Arrows_40: 1248662113
+      Arrows_69: -1713329688
+      Arrows_68: -1119304793
+      Arrows_46: -356954891
+      Arrows_84: -1292558061
+      Arrows_52: 1788114967
+      Arrows_5: -37117725
+      Arrows_57: 696632824
+      Arrows_73: -489848534
+      Arrows_62: -1932471770
+      Arrows_2: -1479820059
+      Arrows_14: -417368241
+      Arrows_25: -646498245
+      Arrows_85: -928555694
+      Arrows_77: 330429980
+      Arrows_36: 712658864
+      Arrows_61: -865526966
+      Arrows_81: 1742504308
+      Arrows_60: -928056022
+      Arrows_74: 768912737
+      Arrows_6: 782420378
+      Arrows_29: -255890968
+      Arrows_53: -1469720598
+      Arrows_65: 328122797
+      Arrows_39: 518619193
+      Arrows_0: -585164790
+      Arrows_82: 998657038
+      Arrows_4: -291351273
+      Arrows_34: 1505283476
+      Arrows_37: -1710849088
+      Arrows_50: 150877546
+      Arrows_56: -1284128416
+      Arrows_67: 1577135295
+      Arrows_66: 642720272
+      Arrows_64: 199511995
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
